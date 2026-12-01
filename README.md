@@ -88,6 +88,11 @@
 </td>
 
 <td align="center">
+<img src="https://skillicons.dev/icons?i=nextjs" width="48" /><br>
+<sub>Next.js</sub>
+</td>
+
+<td align="center">
 <img src="assets/jc.png" width="48" /><br>
 <sub>Compose</sub>
 </td>
@@ -103,11 +108,6 @@
 
 <table>
 <tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mysql" width="48" /><br>
-<sub>MySQL</sub>
-</td>
-
 <td align="center">
 <img src="https://skillicons.dev/icons?i=postgres" width="48" /><br>
 <sub>PostgreSQL</sub>
