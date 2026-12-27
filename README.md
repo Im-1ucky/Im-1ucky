@@ -1,18 +1,20 @@
 <img align="right" width="235" src="assets/me.png" alt="Lucky Reddy">
 
-# Hello World, I'm Lucky Reddy
+<br><br>
 
-**Full-Stack & Forward-Deployed Engineer** · B.Tech CS @ GPREC '27  
+<h3>Hello World, I'm Lucky Reddy</h3>
+
+**Full-Stack & Forward-Deployed Engineer** · B.Tech CS @ GPREC '27
 
 - I understand problems, architect solutions, build them and deploy & maintain them in production.
-- Comfortable across the full lifecycle-APIs, databases, infra and clean interfaces.
+- Usually wired up with Python, Go, React/Next, Postgres and whatever infra keeps it alive.
 
 <br clear="right"/>
 
 <div align="center">
 
 <a href="https://github.com/Im-1ucky">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2400&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=Lucky+Reddy;Full-Stack+%26+FDE;I+ship+to+prod.+Not+just+repos.;%24+whoami?" alt="typing banner">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2400&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=%24+whoami%3F;I+build+solutions%2C+fast+%26+clean.;I+ship+to+prod.+Not+just+repos.;I+use+arch%2C+btw." alt="typing banner">
 </a>
 
 <br>
