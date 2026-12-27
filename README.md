@@ -5,12 +5,12 @@
 <br>
 
 <a href="https://github.com/Im-1ucky">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=Lucky+Reddy;%24+whoami;CS+Student;Android+%26+Web+Developer;Linux+Enthusiast" alt="typing banner">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2400&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=Lucky+Reddy;Full-Stack+%26+FDE;I+ship+to+prod.+Not+just+repos.;%24+whoami?" alt="typing banner">
 </a>
 
 <br>
 
-<a href="https://www.linkedin.com/in/lucky-reddy-535811391/">
+<a href="https://www.linkedin.com/in/lucky-reddy">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="mailto:luckymi11lite@gmail.com">
@@ -35,130 +35,48 @@
 
 <table>
 <tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cpp" width="48" /><br>
-<sub>C/C++</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=python" width="48" /><br>
-<sub>Python</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=go" width="48" /><br>
-<sub>Go</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" width="48" /><br>
-<sub>JavaScript</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=kotlin" width="48" /><br>
-<sub>Kotlin</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=java" width="48" /><br>
-<sub>Java</sub>
-</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=ts" width="48" /><br><sub>TypeScript</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=js" width="48" /><br><sub>JavaScript</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=python" width="48" /><br><sub>Python</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=go" width="48" /><br><sub>Go</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=kotlin" width="48" /><br><sub>Kotlin</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=cpp" width="48" /><br><sub>C/C++</sub></td>
 </tr>
 </table>
 
-### Frameworks
+### Frameworks & Runtime
 
 <table>
 <tr>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=express" width="48" /><br>
-<sub>Express</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=nodejs" width="48" /><br>
-<sub>Node.js</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=react" width="48" /><br>
-<sub>React</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=nextjs" width="48" /><br>
-<sub>Next.js</sub>
-</td>
-
-<td align="center">
-<img src="assets/jc.png" width="48" /><br>
-<sub>Compose</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=flutter" width="48" /><br>
-<sub>Flutter</sub>
-</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nextjs" width="48" /><br><sub>Next.js</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=react" width="48" /><br><sub>React</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="48" /><br><sub>Node.js</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=express" width="48" /><br><sub>Express</sub></td>
+<td align="center"><img src="assets/jc.png" width="48" /><br><sub>Jetpack Compose</sub></td>
 </tr>
 </table>
 
-### Databases
+### Databases & ORM
 
 <table>
 <tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=postgres" width="48" /><br>
-<sub>PostgreSQL</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=sqlite" width="48" /><br>
-<sub>SQLite</sub>
-</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=postgres" width="48" /><br><sub>PostgreSQL</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=prisma" width="48" /><br><sub>Prisma</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=sqlite" width="48" /><br><sub>SQLite</sub></td>
 </tr>
 </table>
 
-### Tools
+### Infra & Tools
 
 <table>
 <tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=linux" width="48" /><br>
-<sub>Linux</sub>
-</td>
-
-<td align="center">
-<img src="assets/arch.png" width="48" /><br>
-<sub>Arch Linux</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="48" /><br>
-<sub>Git</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=neovim" width="48" /><br>
-<sub>Neovim</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=bash" width="48" /><br>
-<sub>Bash</sub>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=blender" width="48" /><br>
-<sub>Blender</sub>
-</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=docker" width="48" /><br><sub>Docker</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=terraform" width="48" /><br><sub>Terraform</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=githubactions" width="48" /><br><sub>Actions</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=linux" width="48" /><br><sub>Linux</sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" width="48" /><br><sub>Git</sub></td>
 </tr>
 </table>
-
-</div>
-
----
 
 <div align="center">
 
@@ -168,12 +86,12 @@
 <tr>
 <td align="center" width="50%">
 
-<img src="assets/stack.png" width="100%" alt="Tech Stack">
+<img src="assets/stack.svg" width="100%" alt="Tech Stack">
 
 </td>
 <td align="center" width="50%">
 
-<img src="assets/domains.png" width="100%" alt="Dev Stack">
+<img src="assets/domains.svg" width="100%" alt="Dev Stack">
 
 </td>
 </tr>
@@ -189,7 +107,7 @@
 
 <img src="https://raw.githubusercontent.com/Im-1ucky/Im-1ucky/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake">
 
-<div align="center">
+</div>
 
 ## `$` the grind
 
