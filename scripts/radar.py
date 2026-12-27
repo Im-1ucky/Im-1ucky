@@ -26,9 +26,9 @@ CHARTS = {
     },
 }
 
-W, H = 1000, 700
-CX, CY, R = 500, 385, 210
-LABEL_R = 278
+W, H = 1000, 740
+CX, CY, R = 500, 420, 210
+LABEL_R = 268
 
 
 def pt(angle_deg, radius):
@@ -41,7 +41,7 @@ def build_svg(title, items):
     angles = [-90 + i * (360 / n) for i in range(n)]
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
-        f'  <text x="{CX}" y="82" text-anchor="middle" font-family="JetBrains Mono, monospace" '
+        f'  <text x="{CX}" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" '
         f'font-size="34" font-weight="700" fill="#e6edf3">{title}</text>',
     ]
 
