@@ -1,8 +1,15 @@
+<img align="right" width="235" src="assets/me.png" alt="Lucky Reddy">
+
+# Hello World, I'm Lucky Reddy
+
+**Full-Stack & Forward-Deployed Engineer** · B.Tech CS @ GPREC '27  
+
+- I understand problems, architect solutions, build them and deploy & maintain them in production.
+- Comfortable across the full lifecycle-APIs, databases, infra and clean interfaces.
+
+<br clear="right"/>
+
 <div align="center">
-
-<img src="assets/luckyfetch.gif" width="100%" alt="LuckyFetch">
-
-<br>
 
 <a href="https://github.com/Im-1ucky">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2400&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=Lucky+Reddy;Full-Stack+%26+FDE;I+ship+to+prod.+Not+just+repos.;%24+whoami?" alt="typing banner">
